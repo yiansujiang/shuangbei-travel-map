@@ -1,0 +1,5 @@
+# 白名單：預設全部忽略，只放行要公開的檔案
+*
+!.gitignore
+!README.md
+!index.html
